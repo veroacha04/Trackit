@@ -1,10 +1,10 @@
-MilestoneAI Smart Contract
+Trackit Smart Contract
 
 A Claritybased smart contract for tracking developmental milestones and providing personalized activity recommendations for children's growth and learning.
 
  Overview
 
-MilestoneAI is a decentralized platform that enables parents, educators, and healthcare providers to:
+Trackit is a decentralized platform that enables parents, educators, and healthcare providers to:
 
  Track Milestones: Monitor key developmental milestones across different age ranges
  Get Recommendations: Receive ageappropriate activity suggestions tailored to each child's development stage
